@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Puzzle Quest</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="menu">
+
+<h1>⭐ Puzzle Quest</h1>
+<p>The Star of Knowledge</p>
+
+<button onclick="go('level.html')">▶ Start Game</button>
+<button onclick="alert('Shop: Hint & Time (prototype)')">🛒 Shop</button>
+<button onclick="toggleSettings()">⚙ Settings</button>
+
+<audio id="menuMusic" src="assets/music/menu.mp3" loop></audio>
+
+<div id="settings" class="popup hidden">
+  <h3>Settings</h3>
+  <label><input type="checkbox" checked onchange="toggleMusic(this)"> Music</label>
+  <br><br>
+  <button onclick="toggleSettings()">Close</button>
+</div>
+
+<script>
+const music = document.getElementById("menuMusic");
+document.body.addEventListener("click",()=>music.play(),{once:true});
+
+function go(p){ location.href=p }
+function toggleSettings(){ settings.classList.toggle("hidden") }
+function toggleMusic(cb){ cb.checked ? music.play() : music.pause() }
+</script>
+
+</body>
+</html>

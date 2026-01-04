@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2 id="levelText"></h2>
+<div id="timer">⏱ 180</div>
+
+<div id="board" class="board"></div>
+<button onclick="checkPuzzle()">Check</button>
+
+<audio id="bgm" src="assets/music/gameplay.mp3" loop></audio>
+<audio id="win" src="assets/music/win.mp3"></audio>
+<audio id="lose" src="assets/music/lose.mp3"></audio>
+<audio id="correct" src="assets/sfx/correct.mp3"></audio>
+<audio id="wrong" src="assets/sfx/wrong.mp3"></audio>
+
+<script src="data.js"></script>
+<script src="game.js"></script>
+<script>
+document.body.addEventListener("click",()=>{
+  bgm.play();
+},{once:true});
+</script>
+
+</body>
+</html>

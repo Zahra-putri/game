@@ -1,0 +1,46 @@
+body{
+  margin:0;
+  font-family:Arial;
+  text-align:center;
+  background:#7b6ee6;
+  color:white;
+}
+.menu{margin-top:120px}
+button{
+  padding:12px 24px;
+  margin:6px;
+  border:none;
+  border-radius:14px;
+  font-weight:bold;
+}
+.levels{
+  display:grid;
+  grid-template-columns:repeat(5,1fr);
+  gap:10px;
+  padding:20px;
+}
+.board{
+  display:grid;
+  gap:8px;
+  justify-content:center;
+  margin:20px;
+}
+input{
+  width:52px;
+  height:52px;
+  border-radius:12px;
+  text-align:center;
+  font-size:18px;
+  border:none;
+}
+.locked{background:#333;color:gold}
+.popup{
+  position:fixed;
+  top:50%;left:50%;
+  transform:translate(-50%,-50%);
+  background:white;
+  color:black;
+  padding:20px;
+  border-radius:16px;
+}
+.hidden{display:none}

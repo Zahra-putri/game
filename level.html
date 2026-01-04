@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Select Level</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Select Level</h2>
+<div class="levels" id="levels"></div>
+
+<script>
+for(let i=1;i<=30;i++){
+  const star = localStorage.getItem("level"+i) || 0;
+  levels.innerHTML += `
+    <button class="level" onclick="go(${i})">
+      Level ${i}<br>⭐ ${star}
+    </button>`;
+}
+function go(l){ location.href=`game.html?level=${l}` }
+</script>
+
+</body>
+</html>
